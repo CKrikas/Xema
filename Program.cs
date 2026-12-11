@@ -62,6 +62,8 @@ using (var scope = app.Services.CreateScope())
     var context = services
         .GetRequiredService<ApplicationDbContext>();
 
+    await context.Database.MigrateAsync();
+
     var userManager = services
         .GetRequiredService<UserManager<ApplicationUser>>();
 

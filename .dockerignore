@@ -1,0 +1,26 @@
+﻿
+# Git
+.git /
+.github /
+
+# Visual Studio
+.vs /
+*.user
+*.suo
+
+# .NET build output
+* */ bin /
+**/ obj /
+**/out/
+artifacts /
+
+# Local configuration and secrets
+.env
+.env.*
+appsettings.Development.json
+
+# Terraform (for future infrastructure work)
+* */.terraform /
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
