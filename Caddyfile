@@ -1,3 +1,7 @@
 ﻿xema.gr {
     reverse_proxy web:8080
 }
+
+www.xema.gr {
+    redir https://xema.gr{uri} permanent
+}
