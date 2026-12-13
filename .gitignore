@@ -367,3 +367,12 @@ FodyWeavers.xsd
 .env
 .env.*
 !.env.example
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+crash.*.log

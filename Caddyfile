@@ -1,0 +1,3 @@
+﻿xema.gr {
+    reverse_proxy web:8080
+}

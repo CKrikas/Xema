@@ -9,6 +9,7 @@
 
   <ItemGroup>
     <Compile Include=".dockerignore" />
+    <Compile Include="Caddyfile" />
   </ItemGroup>
 
   <ItemGroup>
